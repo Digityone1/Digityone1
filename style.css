@@ -903,4 +903,4 @@ color: #17fff0;
 }
 
 }
-.star { display: none; }
+.fa-star { display: none !important; }
